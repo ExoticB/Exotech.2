@@ -1,0 +1,155 @@
+/* Canonical visual tokens extracted from docs/DESIGN.md.
+ * Prefixed with --et-* so Tailwind v4 @theme inline mappings never cycle.
+ * Dark mode is the default and primary Linear-spec canvas.
+ */
+
+:root,
+:root[data-theme="dark"] {
+  /* Colors: Brand & Accent */
+  --et-color-primary: #5e6ad2;
+  --et-color-on-primary: #ffffff;
+  --et-color-primary-hover: #828fff;
+  --et-color-primary-focus: #5e69d1;
+  --et-color-brand-secure: #7a7fad;
+
+  /* Colors: Text Hierarchy */
+  --et-color-ink: #f7f8f8;
+  --et-color-ink-muted: #d0d6e0;
+  --et-color-ink-subtle: #8a8f98;
+  --et-color-ink-tertiary: #62666d;
+
+  /* Colors: Surface Ladder */
+  --et-color-canvas: #010102;
+  --et-color-surface-1: #0f1011;
+  --et-color-surface-2: #141516;
+  --et-color-surface-3: #18191a;
+  --et-color-surface-4: #191a1b;
+
+  /* Colors: Hairline Borders */
+  --et-color-hairline: #23252a;
+  --et-color-hairline-strong: #34343a;
+  --et-color-hairline-tertiary: #3e3e44;
+
+  /* Colors: Inverse */
+  --et-color-inverse-canvas: #ffffff;
+  --et-color-inverse-surface-1: #f5f6f6;
+  --et-color-inverse-surface-2: #f6f7f7;
+  --et-color-inverse-ink: #000000;
+
+  /* Colors: Semantic */
+  --et-color-semantic-success: #27a644;
+  --et-color-semantic-overlay: #000000;
+
+  /* Faint top-edge pixel highlight */
+  --et-surface-edge: rgba(255, 255, 255, 0.04);
+  --et-protrude-top-edge: rgba(255, 255, 255, 0.11);
+  --et-protrude-side-edge: rgba(255, 255, 255, 0.05);
+
+  /* Radii */
+  --et-radius-xs: 4px;
+  --et-radius-sm: 6px;
+  --et-radius-md: 8px;
+  --et-radius-lg: 12px;
+  --et-radius-xl: 16px;
+  --et-radius-xxl: 24px;
+  --et-radius-pill: 9999px;
+  --et-radius-full: 9999px;
+
+  /* Spacing (4px base unit) */
+  --et-space-xxs: 4px;
+  --et-space-xs: 8px;
+  --et-space-sm: 12px;
+  --et-space-md: 16px;
+  --et-space-lg: 24px;
+  --et-space-xl: 32px;
+  --et-space-xxl: 48px;
+  --et-space-section: 96px;
+
+  /* Typography Scale */
+  --et-text-display-xl-size: 80px;
+  --et-text-display-xl-lh: 1.05;
+  --et-text-display-xl-ls: -3px;
+
+  --et-text-display-lg-size: 56px;
+  --et-text-display-lg-lh: 1.1;
+  --et-text-display-lg-ls: -1.8px;
+
+  --et-text-display-md-size: 40px;
+  --et-text-display-md-lh: 1.15;
+  --et-text-display-md-ls: -1px;
+
+  --et-text-headline-size: 28px;
+  --et-text-headline-lh: 1.2;
+  --et-text-headline-ls: -0.6px;
+
+  --et-text-card-title-size: 22px;
+  --et-text-card-title-lh: 1.25;
+  --et-text-card-title-ls: -0.4px;
+
+  --et-text-subhead-size: 20px;
+  --et-text-subhead-lh: 1.4;
+  --et-text-subhead-ls: -0.2px;
+
+  --et-text-body-lg-size: 18px;
+  --et-text-body-lg-lh: 1.5;
+  --et-text-body-lg-ls: -0.1px;
+
+  --et-text-body-size: 16px;
+  --et-text-body-lh: 1.5;
+  --et-text-body-ls: -0.05px;
+
+  --et-text-body-sm-size: 14px;
+  --et-text-body-sm-lh: 1.5;
+  --et-text-body-sm-ls: 0px;
+
+  --et-text-caption-size: 12px;
+  --et-text-caption-lh: 1.4;
+  --et-text-caption-ls: 0px;
+
+  --et-text-button-size: 14px;
+  --et-text-button-lh: 1.2;
+  --et-text-button-ls: 0px;
+
+  --et-text-eyebrow-size: 13px;
+  --et-text-eyebrow-lh: 1.3;
+  --et-text-eyebrow-ls: 0.4px;
+
+  --et-text-mono-size: 13px;
+  --et-text-mono-lh: 1.5;
+  --et-text-mono-ls: 0px;
+}
+
+/* Light Mode override anchored on DESIGN.md inverse tokens.
+ * Preserves hairline hierarchy, #5e6ad2 accent discipline, and zero drop shadows.
+ */
+:root[data-theme="light"] {
+  --et-color-canvas: #ffffff;
+  --et-color-surface-1: #f5f6f6;
+  --et-color-surface-2: #edeff1;
+  --et-color-surface-3: #e5e7eb;
+  --et-color-surface-4: #dcdfe4;
+
+  --et-color-hairline: #e2e4e8;
+  --et-color-hairline-strong: #c8ccd4;
+  --et-color-hairline-tertiary: #b4b9c2;
+
+  --et-color-ink: #0f1011;
+  --et-color-ink-muted: #34343a;
+  --et-color-ink-subtle: #62666d;
+  --et-color-ink-tertiary: #8a8f98;
+
+  --et-color-primary: #5e6ad2;
+  --et-color-primary-hover: #4b56bf;
+  --et-color-primary-focus: #5e69d1;
+  --et-color-on-primary: #ffffff;
+
+  --et-color-inverse-canvas: #0f1011;
+  --et-color-inverse-surface-1: #18191a;
+  --et-color-inverse-surface-2: #23252a;
+  --et-color-inverse-ink: #f7f8f8;
+
+  --et-color-semantic-success: #27a644;
+  --et-surface-edge: rgba(255, 255, 255, 0.7);
+  --et-protrude-top-edge: rgba(255, 255, 255, 0.9);
+  --et-protrude-side-edge: rgba(255, 255, 255, 0.65);
+}
